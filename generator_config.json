@@ -1,0 +1,7 @@
+{
+    "pubName": "xpressgas_sdk",
+    "pubLibrary": "com.xpressgas.sdk",
+    "pubDescription": "Dart SDK for XpressGas",
+    "pubVersion": "1.0.0",
+    "pubRepository": "https://github.com/XpressGas/dart-sdk"
+}

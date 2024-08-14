@@ -1,0 +1,1 @@
+openapi-generator generate -i openapi.yaml -g dart -c ./generator_config.json -o . --skip-validate-spec
