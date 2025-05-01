@@ -14,6 +14,7 @@ class OrderShippingInfo {
   /// Returns a new [OrderShippingInfo] instance.
   OrderShippingInfo({
     this.phone,
+    this.email,
     this.address,
   });
 
@@ -31,21 +32,31 @@ class OrderShippingInfo {
   /// source code must fall back to having a nullable type.
   /// Consider adding a "default:" property in the specification file to hide this note.
   ///
+  String? email;
+
+  ///
+  /// Please note: This property should have been non-nullable! Since the specification file
+  /// does not include a default value (using the "default:" property), however, the generated
+  /// source code must fall back to having a nullable type.
+  /// Consider adding a "default:" property in the specification file to hide this note.
+  ///
   Address? address;
 
   @override
   bool operator ==(Object other) => identical(this, other) || other is OrderShippingInfo &&
     other.phone == phone &&
+    other.email == email &&
     other.address == address;
 
   @override
   int get hashCode =>
     // ignore: unnecessary_parenthesis
     (phone == null ? 0 : phone!.hashCode) +
+    (email == null ? 0 : email!.hashCode) +
     (address == null ? 0 : address!.hashCode);
 
   @override
-  String toString() => 'OrderShippingInfo[phone=$phone, address=$address]';
+  String toString() => 'OrderShippingInfo[phone=$phone, email=$email, address=$address]';
 
   Map<String, dynamic> toJson() {
     final json = <String, dynamic>{};
@@ -53,6 +64,11 @@ class OrderShippingInfo {
       json[r'phone'] = this.phone;
     } else {
       json[r'phone'] = null;
+    }
+    if (this.email != null) {
+      json[r'email'] = this.email;
+    } else {
+      json[r'email'] = null;
     }
     if (this.address != null) {
       json[r'address'] = this.address;
@@ -82,6 +98,7 @@ class OrderShippingInfo {
 
       return OrderShippingInfo(
         phone: mapValueOfType<String>(json, r'phone'),
+        email: mapValueOfType<String>(json, r'email'),
         address: Address.fromJson(json[r'address']),
       );
     }

@@ -724,6 +724,8 @@ components:
       properties:
         phone:
           type: string
+        email:
+          type: string
         address:
           $ref: "#/components/schemas/Address"
     OrderRequest:

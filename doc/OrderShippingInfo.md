@@ -9,6 +9,7 @@ import 'package:xpressgas_sdk/api.dart';
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **phone** | **String** |  | [optional] 
+**email** | **String** |  | [optional] 
 **address** | [**Address**](Address.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
