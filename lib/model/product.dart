@@ -107,7 +107,8 @@ class Product {
         images: json[r'images'] is Iterable
             ? (json[r'images'] as Iterable).cast<String>().toList(growable: false)
             : const [],
-        status: ProductStatusEnum.fromJson(json[r'status']) ?? ProductStatusEnum._('available'),
+        status: ProductStatusEnum.fromJson(json[r'status']) ??
+            ProductStatusEnum.available,
       );
     }
     return null;
