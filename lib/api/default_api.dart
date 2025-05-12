@@ -927,7 +927,7 @@ class DefaultApi {
   /// Parameters:
   ///
   /// * [OrderRequest] orderRequest:
-  Future<Order?> placeOrder({ OrderRequest? orderRequest, }) async {
+  Future<OrderResponse?> placeOrder({ OrderRequest? orderRequest, }) async {
     final response = await placeOrderWithHttpInfo( orderRequest: orderRequest, );
     if (response.statusCode >= HttpStatus.badRequest) {
       throw ApiException(response.statusCode, await _decodeBodyBytes(response));
@@ -936,7 +936,7 @@ class DefaultApi {
     // At the time of writing this, `dart:convert` will throw an "Unexpected end of input"
     // FormatException when trying to decode an empty string.
     if (response.body.isNotEmpty && response.statusCode != HttpStatus.noContent) {
-      return await apiClient.deserializeAsync(await _decodeBodyBytes(response), 'Order',) as Order;
+      return await apiClient.deserializeAsync(await _decodeBodyBytes(response), 'OrderResponse',) as OrderResponse;
     
     }
     return null;

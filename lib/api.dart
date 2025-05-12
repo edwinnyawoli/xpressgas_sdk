@@ -42,6 +42,7 @@ part 'model/order.dart';
 part 'model/order_item.dart';
 part 'model/order_request.dart';
 part 'model/order_request_item.dart';
+part 'model/order_response.dart';
 part 'model/order_shipping_info.dart';
 part 'model/order_status_enum.dart';
 part 'model/paginated_blog_post_response.dart';

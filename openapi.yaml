@@ -204,7 +204,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/Order"
+                $ref: "#/components/schemas/OrderResponse"
         "400":
           description: Invalid input
         "422":
@@ -800,6 +800,14 @@ components:
           $ref: "#/components/schemas/OrderStatusEnum"
       xml:
         name: order
+    OrderResponse:
+      type: object
+      properties:
+        order:
+          $ref: "#/components/schemas/Order"
+        accessCode:
+          type: string
+          default: ""
     Customer:
       type: object
       properties:

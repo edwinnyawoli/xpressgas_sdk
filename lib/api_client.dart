@@ -206,6 +206,8 @@ class ApiClient {
           return OrderRequest.fromJson(value);
         case 'OrderRequestItem':
           return OrderRequestItem.fromJson(value);
+        case 'OrderResponse':
+          return OrderResponse.fromJson(value);
         case 'OrderShippingInfo':
           return OrderShippingInfo.fromJson(value);
         case 'OrderStatusEnum':

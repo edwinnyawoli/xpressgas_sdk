@@ -103,6 +103,7 @@ Class | Method | HTTP request | Description
  - [OrderItem](doc//OrderItem.md)
  - [OrderRequest](doc//OrderRequest.md)
  - [OrderRequestItem](doc//OrderRequestItem.md)
+ - [OrderResponse](doc//OrderResponse.md)
  - [OrderShippingInfo](doc//OrderShippingInfo.md)
  - [OrderStatusEnum](doc//OrderStatusEnum.md)
  - [PaginatedBlogPostResponse](doc//PaginatedBlogPostResponse.md)
