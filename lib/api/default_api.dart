@@ -145,9 +145,12 @@ class DefaultApi {
   /// * [String] city:
   ///   City where vendors are located
   ///
+  /// * [String] region:
+  ///   Region where vendors are located
+  ///
   /// * [num] page:
   ///   Page no of result set
-  Future<Response> findVendorsWithHttpInfo({ String? city, num? page, }) async {
+  Future<Response> findVendorsWithHttpInfo({ String? city, String? region, num? page, }) async {
     // ignore: prefer_const_declarations
     final path = r'/vendors';
 
@@ -160,6 +163,9 @@ class DefaultApi {
 
     if (city != null) {
       queryParams.addAll(_queryParams('', 'city', city));
+    }
+    if (region != null) {
+      queryParams.addAll(_queryParams('', 'region', region));
     }
     if (page != null) {
       queryParams.addAll(_queryParams('', 'page', page));
@@ -188,10 +194,13 @@ class DefaultApi {
   /// * [String] city:
   ///   City where vendors are located
   ///
+  /// * [String] region:
+  ///   Region where vendors are located
+  ///
   /// * [num] page:
   ///   Page no of result set
-  Future<PaginatedVendorsResponse?> findVendors({ String? city, num? page, }) async {
-    final response = await findVendorsWithHttpInfo( city: city, page: page, );
+  Future<PaginatedVendorsResponse?> findVendors({ String? city, String? region, num? page, }) async {
+    final response = await findVendorsWithHttpInfo( city: city, region: region, page: page, );
     if (response.statusCode >= HttpStatus.badRequest) {
       throw ApiException(response.statusCode, await _decodeBodyBytes(response));
     }

@@ -127,7 +127,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **findVendors**
-> PaginatedVendorsResponse findVendors(city, page)
+> PaginatedVendorsResponse findVendors(city, region, page)
 
 Finds Vendors
 
@@ -143,10 +143,11 @@ import 'package:xpressgas_sdk/api.dart';
 
 final api_instance = DefaultApi();
 final city = city_example; // String | City where vendors are located
+final region = region_example; // String | Region where vendors are located
 final page = 8.14; // num | Page no of result set
 
 try {
-    final result = api_instance.findVendors(city, page);
+    final result = api_instance.findVendors(city, region, page);
     print(result);
 } catch (e) {
     print('Exception when calling DefaultApi->findVendors: $e\n');
@@ -158,6 +159,7 @@ try {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **city** | **String**| City where vendors are located | [optional] 
+ **region** | **String**| Region where vendors are located | [optional] 
  **page** | **num**| Page no of result set | [optional] 
 
 ### Return type

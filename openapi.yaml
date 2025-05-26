@@ -104,6 +104,12 @@ paths:
           required: false
           schema:
             type: string
+        - name: region
+          in: query
+          description: Region where vendors are located
+          required: false
+          schema:
+            type: string
         - name: page
           in: query
           description: Page no of result set
