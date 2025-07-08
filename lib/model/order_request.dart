@@ -13,9 +13,18 @@ part of com.xpressgas.sdk;
 class OrderRequest {
   /// Returns a new [OrderRequest] instance.
   OrderRequest({
+    this.isFirstTimeCustomer,
     this.items = const [],
     this.shippingInfo,
   });
+
+  ///
+  /// Please note: This property should have been non-nullable! Since the specification file
+  /// does not include a default value (using the "default:" property), however, the generated
+  /// source code must fall back to having a nullable type.
+  /// Consider adding a "default:" property in the specification file to hide this note.
+  ///
+  bool? isFirstTimeCustomer;
 
   List<OrderRequestItem> items;
 
@@ -29,20 +38,27 @@ class OrderRequest {
 
   @override
   bool operator ==(Object other) => identical(this, other) || other is OrderRequest &&
+    other.isFirstTimeCustomer == isFirstTimeCustomer &&
     _deepEquality.equals(other.items, items) &&
     other.shippingInfo == shippingInfo;
 
   @override
   int get hashCode =>
     // ignore: unnecessary_parenthesis
+    (isFirstTimeCustomer == null ? 0 : isFirstTimeCustomer!.hashCode) +
     (items.hashCode) +
     (shippingInfo == null ? 0 : shippingInfo!.hashCode);
 
   @override
-  String toString() => 'OrderRequest[items=$items, shippingInfo=$shippingInfo]';
+  String toString() => 'OrderRequest[isFirstTimeCustomer=$isFirstTimeCustomer, items=$items, shippingInfo=$shippingInfo]';
 
   Map<String, dynamic> toJson() {
     final json = <String, dynamic>{};
+    if (this.isFirstTimeCustomer != null) {
+      json[r'isFirstTimeCustomer'] = this.isFirstTimeCustomer;
+    } else {
+      json[r'isFirstTimeCustomer'] = null;
+    }
       json[r'items'] = this.items;
     if (this.shippingInfo != null) {
       json[r'shippingInfo'] = this.shippingInfo;
@@ -71,6 +87,7 @@ class OrderRequest {
       }());
 
       return OrderRequest(
+        isFirstTimeCustomer: mapValueOfType<bool>(json, r'isFirstTimeCustomer'),
         items: OrderRequestItem.listFromJson(json[r'items']),
         shippingInfo: OrderShippingInfo.fromJson(json[r'shippingInfo']),
       );

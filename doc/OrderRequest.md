@@ -8,6 +8,7 @@ import 'package:xpressgas_sdk/api.dart';
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**isFirstTimeCustomer** | **bool** |  | [optional] 
 **items** | [**List<OrderRequestItem>**](OrderRequestItem.md) |  | [optional] [default to const []]
 **shippingInfo** | [**OrderShippingInfo**](OrderShippingInfo.md) |  | [optional] 
 

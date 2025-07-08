@@ -737,6 +737,8 @@ components:
     OrderRequest:
       type: object
       properties:
+        isFirstTimeCustomer:
+          type: boolean
         items:
           type: array
           items:
