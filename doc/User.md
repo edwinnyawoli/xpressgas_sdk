@@ -9,7 +9,7 @@ import 'package:xpressgas_sdk/api.dart';
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **int** |  | [optional] 
-**username** | **String** |  | [optional] 
+**isFirstTimeCustomer** | **bool** |  | [optional] 
 **name** | **String** |  | [optional] 
 **email** | **String** |  | [optional] 
 **password** | **String** |  | [optional] 

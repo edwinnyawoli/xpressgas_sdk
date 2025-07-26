@@ -14,7 +14,7 @@ class User {
   /// Returns a new [User] instance.
   User({
     this.id,
-    this.username,
+    this.isFirstTimeCustomer,
     this.name,
     this.email,
     this.password,
@@ -37,7 +37,7 @@ class User {
   /// source code must fall back to having a nullable type.
   /// Consider adding a "default:" property in the specification file to hide this note.
   ///
-  String? username;
+  bool? isFirstTimeCustomer;
 
   ///
   /// Please note: This property should have been non-nullable! Since the specification file
@@ -91,7 +91,7 @@ class User {
   @override
   bool operator ==(Object other) => identical(this, other) || other is User &&
     other.id == id &&
-    other.username == username &&
+    other.isFirstTimeCustomer == isFirstTimeCustomer &&
     other.name == name &&
     other.email == email &&
     other.password == password &&
@@ -103,7 +103,7 @@ class User {
   int get hashCode =>
     // ignore: unnecessary_parenthesis
     (id == null ? 0 : id!.hashCode) +
-    (username == null ? 0 : username!.hashCode) +
+    (isFirstTimeCustomer == null ? 0 : isFirstTimeCustomer!.hashCode) +
     (name == null ? 0 : name!.hashCode) +
     (email == null ? 0 : email!.hashCode) +
     (password == null ? 0 : password!.hashCode) +
@@ -112,7 +112,7 @@ class User {
     (userStatus == null ? 0 : userStatus!.hashCode);
 
   @override
-  String toString() => 'User[id=$id, username=$username, name=$name, email=$email, password=$password, phone=$phone, profileImageUrl=$profileImageUrl, userStatus=$userStatus]';
+  String toString() => 'User[id=$id, isFirstTimeCustomer=$isFirstTimeCustomer, name=$name, email=$email, password=$password, phone=$phone, profileImageUrl=$profileImageUrl, userStatus=$userStatus]';
 
   Map<String, dynamic> toJson() {
     final json = <String, dynamic>{};
@@ -121,10 +121,10 @@ class User {
     } else {
       json[r'id'] = null;
     }
-    if (this.username != null) {
-      json[r'username'] = this.username;
+    if (this.isFirstTimeCustomer != null) {
+      json[r'is_first_time_customer'] = this.isFirstTimeCustomer;
     } else {
-      json[r'username'] = null;
+      json[r'is_first_time_customer'] = null;
     }
     if (this.name != null) {
       json[r'name'] = this.name;
@@ -179,7 +179,7 @@ class User {
 
       return User(
         id: mapValueOfType<int>(json, r'id'),
-        username: mapValueOfType<String>(json, r'username'),
+        isFirstTimeCustomer: mapValueOfType<bool>(json, r'is_first_time_customer'),
         name: mapValueOfType<String>(json, r'name'),
         email: mapValueOfType<String>(json, r'email'),
         password: mapValueOfType<String>(json, r'password'),

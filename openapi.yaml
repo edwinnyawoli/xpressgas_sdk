@@ -859,9 +859,8 @@ components:
           type: integer
           format: int64
           example: 10
-        username:
-          type: string
-          example: theUser
+        is_first_time_customer:
+          type: boolean
         name:
           type: string
           example: John Doe
