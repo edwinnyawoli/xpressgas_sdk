@@ -31,6 +31,7 @@ part 'auth/http_bearer_auth.dart';
 part 'api/default_api.dart';
 
 part 'model/address.dart';
+part 'model/app_configuration_data_inner.dart';
 part 'model/blog_post.dart';
 part 'model/customer.dart';
 part 'model/get_latest_order_status200_response.dart';

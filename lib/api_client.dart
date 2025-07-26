@@ -184,6 +184,8 @@ class ApiClient {
           return value is DateTime ? value : DateTime.tryParse(value);
         case 'Address':
           return Address.fromJson(value);
+        case 'AppConfigurationDataInner':
+          return AppConfigurationDataInner.fromJson(value);
         case 'BlogPost':
           return BlogPost.fromJson(value);
         case 'Customer':

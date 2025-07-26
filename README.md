@@ -69,6 +69,7 @@ Class | Method | HTTP request | Description
 *DefaultApi* | [**findOrderById**](doc//DefaultApi.md#findorderbyid) | **GET** /orders/{orderId} | Find order by ID
 *DefaultApi* | [**findProductById**](doc//DefaultApi.md#findproductbyid) | **GET** /products/{productId} | Find product by ID
 *DefaultApi* | [**findVendors**](doc//DefaultApi.md#findvendors) | **GET** /vendors | Finds Vendors
+*DefaultApi* | [**getAppConfigurations**](doc//DefaultApi.md#getappconfigurations) | **GET** /app-configurations | Get app configurations
 *DefaultApi* | [**getBlogPosts**](doc//DefaultApi.md#getblogposts) | **GET** /blog | Get blog posts
 *DefaultApi* | [**getCustomerOrders**](doc//DefaultApi.md#getcustomerorders) | **GET** /orders | Get customer orders by page
 *DefaultApi* | [**getLatestOrderStatus**](doc//DefaultApi.md#getlatestorderstatus) | **GET** /latest-order-status | Get status of latest order
@@ -92,6 +93,7 @@ Class | Method | HTTP request | Description
 ## Documentation For Models
 
  - [Address](doc//Address.md)
+ - [AppConfigurationDataInner](doc//AppConfigurationDataInner.md)
  - [BlogPost](doc//BlogPost.md)
  - [Customer](doc//Customer.md)
  - [GetLatestOrderStatus200Response](doc//GetLatestOrderStatus200Response.md)

@@ -16,6 +16,21 @@ info:
 servers:
   - url: https://xpressgas.com/api
 paths:
+  /app-configurations:
+    get:
+      summary: Get app configurations
+      description: Get app configurations
+      operationId: getAppConfigurations
+      responses:
+        "200":
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AppConfigurationData"
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/AppConfigurationData"
   /otps/:
     get:
       summary: Request an OTP
@@ -576,6 +591,25 @@ paths:
         - api_key: []
 components:
   schemas:
+    AppConfigurationData:
+      type: array
+      items:
+        type: object
+        properties:
+          configuration_key:
+            type: string
+            description: The key of the configuration
+            enum:
+              - first_time_customer_cost
+          value:
+            type: string
+            description: The value of the configuration
+          description:
+            type: string
+            description: A description of the configuration
+            example: "This is the cost first time customers are required to pay."
+      xml:
+        name: "AppConfigurationData"
     PaginatedBlogPostResponse:
       type: object
       properties:

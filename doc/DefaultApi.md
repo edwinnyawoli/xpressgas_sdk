@@ -12,6 +12,7 @@ Method | HTTP request | Description
 [**findOrderById**](DefaultApi.md#findorderbyid) | **GET** /orders/{orderId} | Find order by ID
 [**findProductById**](DefaultApi.md#findproductbyid) | **GET** /products/{productId} | Find product by ID
 [**findVendors**](DefaultApi.md#findvendors) | **GET** /vendors | Finds Vendors
+[**getAppConfigurations**](DefaultApi.md#getappconfigurations) | **GET** /app-configurations | Get app configurations
 [**getBlogPosts**](DefaultApi.md#getblogposts) | **GET** /blog | Get blog posts
 [**getCustomerOrders**](DefaultApi.md#getcustomerorders) | **GET** /orders | Get customer orders by page
 [**getLatestOrderStatus**](DefaultApi.md#getlatestorderstatus) | **GET** /latest-order-status | Get status of latest order
@@ -169,6 +170,45 @@ Name | Type | Description  | Notes
 ### Authorization
 
 [api_key](../README.md#api_key)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json, application/xml
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **getAppConfigurations**
+> List<AppConfigurationDataInner> getAppConfigurations()
+
+Get app configurations
+
+Get app configurations
+
+### Example
+```dart
+import 'package:xpressgas_sdk/api.dart';
+
+final api_instance = DefaultApi();
+
+try {
+    final result = api_instance.getAppConfigurations();
+    print(result);
+} catch (e) {
+    print('Exception when calling DefaultApi->getAppConfigurations: $e\n');
+}
+```
+
+### Parameters
+This endpoint does not need any parameter.
+
+### Return type
+
+[**List<AppConfigurationDataInner>**](AppConfigurationDataInner.md)
+
+### Authorization
+
+No authorization required
 
 ### HTTP request headers
 
