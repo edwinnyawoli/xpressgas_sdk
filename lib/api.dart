@@ -52,6 +52,7 @@ part 'model/paginated_orders_response.dart';
 part 'model/paginated_products_response.dart';
 part 'model/paginated_vendors_response.dart';
 part 'model/product.dart';
+part 'model/public_api_keys_response.dart';
 part 'model/update_notification_setting_request.dart';
 part 'model/user.dart';
 part 'model/user_login_form.dart';

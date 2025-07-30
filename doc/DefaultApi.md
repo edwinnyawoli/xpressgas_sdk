@@ -19,6 +19,7 @@ Method | HTTP request | Description
 [**getLoggedInUser**](DefaultApi.md#getloggedinuser) | **GET** /user | Get current logged in user
 [**getNotificationSettings**](DefaultApi.md#getnotificationsettings) | **GET** /settings/notifications | Get user notification settings
 [**getProducts**](DefaultApi.md#getproducts) | **GET** /products | Get products
+[**getPublicApiKeys**](DefaultApi.md#getpublicapikeys) | **GET** /third-party-keys | Get public API keys
 [**getUserNotifications**](DefaultApi.md#getusernotifications) | **GET** /notifications | Get notifications for user
 [**getVendorGroups**](DefaultApi.md#getvendorgroups) | **GET** /vendors/groups | Get vendor groups
 [**loginUser**](DefaultApi.md#loginuser) | **POST** /login | Logs user into the system
@@ -488,6 +489,45 @@ Name | Type | Description  | Notes
 
  - **Content-Type**: Not defined
  - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **getPublicApiKeys**
+> PublicApiKeysResponse getPublicApiKeys()
+
+Get public API keys
+
+Get public API keys for third party integrations
+
+### Example
+```dart
+import 'package:xpressgas_sdk/api.dart';
+
+final api_instance = DefaultApi();
+
+try {
+    final result = api_instance.getPublicApiKeys();
+    print(result);
+} catch (e) {
+    print('Exception when calling DefaultApi->getPublicApiKeys: $e\n');
+}
+```
+
+### Parameters
+This endpoint does not need any parameter.
+
+### Return type
+
+[**PublicApiKeysResponse**](PublicApiKeysResponse.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json, application/xml
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 

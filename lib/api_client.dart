@@ -226,6 +226,8 @@ class ApiClient {
           return PaginatedVendorsResponse.fromJson(value);
         case 'Product':
           return Product.fromJson(value);
+        case 'PublicApiKeysResponse':
+          return PublicApiKeysResponse.fromJson(value);
         case 'UpdateNotificationSettingRequest':
           return UpdateNotificationSettingRequest.fromJson(value);
         case 'User':

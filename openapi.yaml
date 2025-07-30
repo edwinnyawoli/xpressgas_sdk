@@ -31,6 +31,21 @@ paths:
             application/xml:
               schema:
                 $ref: "#/components/schemas/AppConfigurationData"
+  /third-party-keys:
+    get:
+      summary: Get public API keys
+      description: Get public API keys for third party integrations
+      operationId: getPublicApiKeys
+      responses:
+        "200":
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PublicApiKeysResponse"
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/PublicApiKeysResponse"
   /otps/:
     get:
       summary: Request an OTP
@@ -610,6 +625,12 @@ components:
             example: "This is the cost first time customers are required to pay."
       xml:
         name: "AppConfigurationData"
+    PublicApiKeysResponse:
+      type: object
+      properties:
+        paystackPublicKey:
+          type: string
+          description: The public key for paystack
     PaginatedBlogPostResponse:
       type: object
       properties:

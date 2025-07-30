@@ -76,6 +76,7 @@ Class | Method | HTTP request | Description
 *DefaultApi* | [**getLoggedInUser**](doc//DefaultApi.md#getloggedinuser) | **GET** /user | Get current logged in user
 *DefaultApi* | [**getNotificationSettings**](doc//DefaultApi.md#getnotificationsettings) | **GET** /settings/notifications | Get user notification settings
 *DefaultApi* | [**getProducts**](doc//DefaultApi.md#getproducts) | **GET** /products | Get products
+*DefaultApi* | [**getPublicApiKeys**](doc//DefaultApi.md#getpublicapikeys) | **GET** /third-party-keys | Get public API keys
 *DefaultApi* | [**getUserNotifications**](doc//DefaultApi.md#getusernotifications) | **GET** /notifications | Get notifications for user
 *DefaultApi* | [**getVendorGroups**](doc//DefaultApi.md#getvendorgroups) | **GET** /vendors/groups | Get vendor groups
 *DefaultApi* | [**loginUser**](doc//DefaultApi.md#loginuser) | **POST** /login | Logs user into the system
@@ -114,6 +115,7 @@ Class | Method | HTTP request | Description
  - [PaginatedProductsResponse](doc//PaginatedProductsResponse.md)
  - [PaginatedVendorsResponse](doc//PaginatedVendorsResponse.md)
  - [Product](doc//Product.md)
+ - [PublicApiKeysResponse](doc//PublicApiKeysResponse.md)
  - [UpdateNotificationSettingRequest](doc//UpdateNotificationSettingRequest.md)
  - [User](doc//User.md)
  - [UserLoginForm](doc//UserLoginForm.md)

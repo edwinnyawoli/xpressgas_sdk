@@ -25,6 +25,7 @@ doc/PaginatedOrdersResponse.md
 doc/PaginatedProductsResponse.md
 doc/PaginatedVendorsResponse.md
 doc/Product.md
+doc/PublicApiKeysResponse.md
 doc/UpdateNotificationSettingRequest.md
 doc/User.md
 doc/UserLoginForm.md
@@ -66,6 +67,7 @@ lib/model/paginated_orders_response.dart
 lib/model/paginated_products_response.dart
 lib/model/paginated_vendors_response.dart
 lib/model/product.dart
+lib/model/public_api_keys_response.dart
 lib/model/update_notification_setting_request.dart
 lib/model/user.dart
 lib/model/user_login_form.dart
